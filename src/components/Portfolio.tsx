@@ -228,7 +228,7 @@ function Hero() {
           </div>
           <div className="absolute -left-6 top-8 rounded-2xl border border-border bg-background/80 px-4 py-2 shadow-card backdrop-blur">
             <div className="text-xs text-muted-foreground">CGPA</div>
-            <div className="text-lg font-bold">8.2 / 10</div>
+            <div className="text-lg font-bold">7.62 / 10</div>
           </div>
           <div className="absolute -right-4 bottom-8 rounded-2xl border border-border bg-background/80 px-4 py-2 shadow-card backdrop-blur">
             <div className="text-xs text-muted-foreground">Stack</div>
@@ -259,7 +259,7 @@ function About() {
           </p>
           <div className="mt-6 grid grid-cols-3 gap-4">
             {[
-              { k: "8.2", v: "CGPA" },
+              { k: "7.62", v: "CGPA" },
               { k: "2", v: "Projects" },
               { k: "2", v: "Certs" },
             ].map((s) => (
@@ -358,19 +358,19 @@ const EDU = [
   {
     degree: "Bachelor of Computer Applications",
     school: "Acropolis Institute of Technology, Indore",
-    period: "2023 – 2026",
-    score: "CGPA: 8.2 / 10",
+    period: "2024 – 2027",
+    score: "CGPA: 7.62 / 10",
   },
   {
     degree: "Class XII (PCM)",
     school: "Sandipani School",
-    period: "2022 – 2023",
+    period: "2023 – 2024",
     score: "62%",
   },
   {
     degree: "Class X",
     school: "Sandipani School",
-    period: "2020 – 2021",
+    period: "2021 – 2022",
     score: "70%",
   },
 ];
